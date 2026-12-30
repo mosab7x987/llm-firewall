@@ -10,7 +10,7 @@ readme = "README.md"
 dependencies = []
 requires-python = ">=3.10"
 license = {text = "MIT"}
-authors = [{name = "Mosab Ammar Al Ahmed"}]
+authors = [{name = "Mosab Al Ahmed"}]
 keywords = ["llm", "prompt-injection", "jailbreak", "security", "arabic", "firewall"]
 classifiers = [
     "Programming Language :: Python :: 3",
