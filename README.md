@@ -232,4 +232,4 @@ examples/        sample prompts to try
 
 ## License
 
-MIT — Mosab Ammar Al Ahmed. See [LICENSE](LICENSE).
+MIT — Mosab Al Ahmed. See [LICENSE](LICENSE).
